@@ -2,7 +2,7 @@ Installation steps:
 
 1) Adjust log settings accordingly (read 'Logging' section in ReadMe)
 
-2) Run installer on the CENTRAL NODE and install to your Qlik Sense share location. This usually is the same place as the location of your `Apps` folder (example install path: `\\myServer\qlikShare\TelemetryDashboard`).
+2) There are two ways you can initialize your environment in version 4+ (there is no longer an actual installer). You can either double click the TelemetryDashboard.exe file, or from an administrator command prompt, run `TelemetryDashboard.exe -intialize`. Both of these methods should be done on the CENTRAL NODE.
 
 3) Once installed, you will see 2 new tasks, 2 data connections and 1 new app in the QMC.
 ![](https://raw.githubusercontent.com/wiki/eapowertools/qs-telemetry-dashboard/imgs/install1.png)
