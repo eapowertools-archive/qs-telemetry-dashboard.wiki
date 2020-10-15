@@ -16,9 +16,9 @@
 
 [**Video Resources**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Video-Resources)  
 
-
+  
 **Advanced Usage**:  
-
+  
 [**Command Line Flags**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Command-Line-Flags)  
 
 [**Scheduling TelemetryDashboard 1 Generate Metadata**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Scheduling-TelemetryDashboard-1-Generate-Metadata)  
