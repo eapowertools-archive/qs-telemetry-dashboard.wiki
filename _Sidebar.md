@@ -15,7 +15,7 @@
 [**Frequenty Asked Questions**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/FAQ)  
 
 [**Video Resources**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Video-Resources)  
-
+  
   
 **Advanced Usage**:  
   
