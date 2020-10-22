@@ -12,3 +12,7 @@ The three mode flags are:
 \
 -test  
 > This will simply test the connection to the Qlik Sense Repository Service to make sure the communication is working properly  
+
+\
+\
+The last flag is `-debug` which can be added to any of these (enabled on -test by default) to enable debug logging.
