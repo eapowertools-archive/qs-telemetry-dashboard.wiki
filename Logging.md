@@ -41,7 +41,7 @@ Note that is possible to track _only_ process time or peak memory.  It is not re
 
 ## Reading the logs
  - Telemetry data is logged to `C:\ProgramData\Qlik\Sense\Log\Engine\Trace\<hostname>_QixPerformance_Engine.txt` and rolls to the ArchivedLogsFolder in your ServiceCluster share (this is the default location, and could have been modified to a different location).
- - In addition to the common fields found described here [http://help.qlik.com/en-US/sense/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm](http://help.qlik.com/en-US/sense/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm), fields relevant to telemetry are:
+ - In addition to the common fields found described [here]](http://help.qlik.com/en-US/sense/Subsystems/PlanningQlikSenseDeployments/Content/Deployment/Server-Logging-Tracing-Log-File-Format-Common-Fields.htm), fields relevant to telemetry are:
 	 - **Level**: The logging level threshold the engine operation met.
 	 - **ActiveUserId**: The User ID of the user performing the operation.
 	 - **Method**: The engine operation itself. See _Important Engine Operations_ below for more.

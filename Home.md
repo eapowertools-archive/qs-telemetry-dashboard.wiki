@@ -5,4 +5,4 @@ With the February 2018 of Qlik Sense, it is possible to capture granular usage m
 
 ### Requirements
  - Qlik Sense Enterprise February 2018 or later
- - Enable Telemetry Logging, instructions can be found on the sidebar
+ - Enable Telemetry Logging, [instructions](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Logging).
