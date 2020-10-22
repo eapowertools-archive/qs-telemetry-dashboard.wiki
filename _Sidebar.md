@@ -8,8 +8,6 @@
 \
 [**Telemetry Dashboard Configuration**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Telemetry-Dashboard-Configuration)  
 \
-[**Security Considerations**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Security-Considerations)  
-\
 [**Upgrade/Uninstall**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/Upgrade-Uninstall)  
 \
 [**Frequenty Asked Questions**](https://github.com/eapowertools/qs-telemetry-dashboard/wiki/FAQ)  
