@@ -1,8 +1,6 @@
  ## Upgrading/Uninstalling
   - To upgrade the version of the Telemetry Dashboard, simply download the latest .exe file and run the application (or from the command line with the `-initialize` flag).  
-\
-\  
-
+  
 ## Uninstalling
 Uninstalling the telemetry dashboard consists of a few steps:
 - delete the `TelemetryDashboard` folder from the Qlik Share folder
