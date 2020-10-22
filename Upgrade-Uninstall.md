@@ -1,5 +1,5 @@
  ## Upgrading/Uninstalling
-  - To upgrade the version of the Telemetry Dashboard, simply download the latest .exe file and run the application (or from the command line with the `-initialize` flag).
+  - To upgrade the version of the Telemetry Dashboard, simply download the latest .exe file and run the application (or from the command line with the `-initialize` flag).  
 \
 \
 ## Uninstalling
