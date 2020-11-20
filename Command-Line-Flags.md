@@ -14,5 +14,9 @@ The three mode flags are:
 > This will simply test the connection to the Qlik Sense Repository Service to make sure the communication is working properly  
 
 \
+-uselocalengine  
+> By default, the telemetry dashboard will use the central node engine for fetching engine objects to avoid load balancing rules. If this becomes an issue, this flag will use the engine local to where the metadata fetch is run  
+
+\
 \
 The last flag is `-debug` which can be added to any of these (enabled on -test by default) to enable debug logging.
