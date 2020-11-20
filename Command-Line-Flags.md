@@ -14,7 +14,7 @@ There are 3 modes the TelemetryDashboard.exe has, and one flag that can be added
 > This will simply test the connection to the Qlik Sense Repository Service to make sure the communication is working properly  
 
 
-\
+
 # Additional Flags:  
 \
 -uselocalengine  
