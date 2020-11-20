@@ -15,7 +15,6 @@ There are 3 modes the TelemetryDashboard.exe has, and one flag that can be added
 
 
 \
-\
 # Additional Flags:  
 \
 -uselocalengine  
