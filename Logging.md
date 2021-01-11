@@ -24,7 +24,7 @@
     WarningProcessTimeMs=30000
 
     ```
- - *Note*: Ensure that there is a blank space at the engine of the `Settings.ini` file.
+ - *Note*: Ensure that there is a blank line at the end of the `Settings.ini` file.
  - Save and close the file.
  - Restart the **Qlik Sense Engine Service** Windows service.
  - Repeat for each engine for which telemetry should be enabled.
