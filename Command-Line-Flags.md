@@ -22,7 +22,11 @@ There are 3 modes the TelemetryDashboard.exe has, and one flag that can be added
 
 \
 -skipcopy  
-> By default, the telemetry dashboard will copy itself to the share folder which is the location it needs to be in for it to function properly. Sometimes depending on the share, the UNC path is unable to resolve, and at that point you should use this flag. You will need to make sure the `TelemetryDashboard.exe` is indeed in the CORRECT location before triggering the task. The path it needs to be in will be in the logs, but it should be a folder called `TelemetryDashboard`. This folder should be at the root of the share folder for Qlik Sense.  
+> By default, the telemetry dashboard will copy itself to the share folder which is the location it needs to be in for it to function properly. Sometimes depending on the share, the UNC path is unable to resolve, and at that point you should use this flag. You will need to make sure the `TelemetryDashboard.exe` is indeed in the CORRECT location before triggering the task. The path it needs to be in will be in the logs, but it should be a folder called `TelemetryDashboard`. This folder should be at the root of the share folder for Qlik Sense. The account running the Qlik Sense Enterprise services should also have access to the executable.  
+
+\
+-enginetimeout=30000  
+> By default, the engine timeout value is 30000 ms. If you want to lengthen or shorten this value, this command line argument can be used.    
 
 \
 The last flag is `-debug` which can be added to any of these (enabled on -test by default) to enable debug logging.
