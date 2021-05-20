@@ -26,7 +26,7 @@ There are 3 modes the TelemetryDashboard.exe has, and one flag that can be added
 
 \
 -enginetimeout=30000  
-> By default, the engine timeout value is 30000 ms. If you want to lengthen or shorten this value, this command line argument can be used.    
+> By default, the engine timeout value is 30000 ms. If you want to lengthen or shorten this value, this command line argument can be used. If you want this value to persist for every run, you will need to manually edit the first external program task.    
 
 \
 The last flag is `-debug` which can be added to any of these (enabled on -test by default) to enable debug logging.
